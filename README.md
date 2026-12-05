@@ -47,8 +47,44 @@ The system displays the detected emotion and its confidence score.
 
 Tools
 
-Google Colab and Python.
+Google Colab and python
+Project Outputs
 
-Conclusion
+1. Input Image
 
-This project demonstrates how AI and Deep Learning can be used for facial emotion recognition.
+The system accepts an uploaded facial image as input.
+
+2. Face Detection
+
+The system detects the human face using OpenCV.
+
+3. Emotion Detection
+
+DeepFace analyzes the facial image and identifies the dominant emotion.
+
+4. Final Result
+
+The system displays:
+
+- Detected Emotion
+- Emotion Confidence Score
+- Emotion Scores for all categories
+
+Supported Emotions
+
+- Happy
+- Sad
+- Angry
+- Fear
+- Surprise
+- Neutral
+- Disgust
+
+Sample Output
+
+AI EMOTION DETECTION RESULT
+
+Detected Emotion: HAPPY
+Confidence Score: 95.20%
+
+PROJECT COMPLETED
